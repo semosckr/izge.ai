@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İZGE | Giriş Yap</title>
+  <link rel="stylesheet" href="giris.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">
+      <img src="logo.png" alt="İZGE Logo">
+    </a>
+    <a href="index.html" class="back-link">← Ana Sayfaya Dön</a>
+  </header>
+
+  <main class="auth-container">
+    <section class="auth-card">
+      <div class="auth-heading">
+        <span class="eyebrow">İZGE AI CREATIVE STUDIO</span>
+        <h1 id="formTitle">Tekrar Hoş Geldin.</h1>
+        <p id="formDescription">Projelerine devam etmek için giriş yap.</p>
+      </div>
+
+      <div class="auth-tabs">
+        <button type="button" class="tab active" id="loginTab">Giriş Yap</button>
+        <button type="button" class="tab" id="registerTab">Kayıt Ol</button>
+      </div>
+
+      <form id="authForm">
+        <div class="form-group" id="nameGroup" hidden>
+          <label for="name">Ad Soyad</label>
+          <input type="text" id="name" placeholder="Adın ve soyadın">
+        </div>
+
+        <div class="form-group">
+          <label for="email">E-posta</label>
+          <input type="email" id="email" placeholder="ornek@mail.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Şifre</label>
+          <input type="password" id="password" placeholder="Şifren" required minlength="6">
+        </div>
+
+        <button type="submit" class="submit-button" id="submitButton">
+          Giriş Yap
+        </button>
+
+        <p id="authMessage" class="auth-message"></p>
+      </form>
+
+      <p class="bottom-note">
+        Yaratıcılığını keşfet. Fikirlerini tasarıma dönüştür.
+      </p>
+    </section>
+  </main>
+
+  <script src="giris.js"></script>
+</body>
+</html>

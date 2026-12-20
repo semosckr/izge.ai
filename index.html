@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="İZGE - Yapay zekâ destekli yaratıcı tasarım stüdyosu.">
+  <title>İZGE | Yaratıcı Tasarım Stüdyosu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="navbar">
+    <a href="#" class="logo" aria-label="İZGE ana sayfa">
+  <img src="logo.png" alt="İZGE Logo">
+</a>
+
+    <nav>
+      <a href="#kesfet">Keşfet</a>
+      <a href="#nasil-calisir">Nasıl Çalışır?</a>
+      <a href="#hakkinda">Hakkımızda</a>
+ 
+    </nav>
+
+    <div class="user-menu" id="userMenu">
+      <a href="giris.html" class="login-link" id="loginLink">Giriş Yap</a>
+
+      <div class="profile-area" id="profileArea" hidden>
+        <button class="profile-button" id="profileButton" type="button">
+          <span class="profile-icon"> S </span>
+          <span id="userName"></span>
+          <span class="profile-arrow"></span>
+        </button>
+
+        <div class="profile-dropdown" id="profileDropdown" hidden>
+          <a href="projelerim.html">Projelerim</a>
+          <button id="logoutButton" type="button">Çıkış Yap</button>
+        </div>
+      </div>
+    </div>
+
+  </header>
+
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">YARATICILIĞIN YENİ HÂLİ</p>
+
+        <h1>
+          Fikirlerini<br>
+          <span>tasarıma</span> dönüştür.
+        </h1>
+
+        <p class="hero-description">
+          Yaratıcı fikirlerini yapay zekâ ile keşfet.
+          Kendi tarzını oluştur, farklı tasarım alternatiflerini
+          dene ve hayal ettiğin tasarıma ulaş.
+        </p>
+
+        <a href="#olustur" class="primary-button">
+          Tasarımını Oluştur <span>↗</span>
+        </a>
+
+        <p class="hero-note">FİKRİN. TARZIN. TASARIMIN.</p>
+      </div>
+
+      <div class="hero-visual">
+        <div class="visual-label">01 / YARATICI KEŞİF</div>
+
+        <div class="poster">
+          <span class="poster-small">İZGE YARATICI TASARIM STÜDYOSU</span>
+
+          <h2>
+            KENDİ<br>
+            TARZINI<br>
+            <i>YARAT.</i>
+          </h2>
+
+          <span class="poster-bottom">
+            SINIRSIZ YARATICILIK — 2026
+          </span>
+        </div>
+
+        <div class="visual-caption">
+          Bir fikir, sonsuz olasılık.
+        </div>
+      </div>
+    </section>
+
+    <section class="categories" id="kesfet">
+      <div class="section-heading">
+        <p class="eyebrow">TASARIM DÜNYASINI KEŞFET</p>
+        <h2>Her fikir bir tasarımla başlar.</h2>
+        <p>İlk adımını seç ve yaratıcı sürecini başlat.</p>
+      </div>
+
+      <div class="category-grid">
+
+  <button class="category-card" data-category="Afiş ve Poster">
+    <span class="category-number">01</span>
+    <span class="category-icon">✳</span>
+    <h3>Afiş ve Poster</h3>
+    <p>Fikirlerini etkileyici afişlere dönüştür.</p>
+    <span class="card-link">Tasarla ↗</span>
+  </button>
+
+  <button class="category-card" data-category="Sosyal Medya Tasarımı">
+    <span class="category-number">02</span>
+    <span class="category-icon">▧</span>
+    <h3>Sosyal Medya</h3>
+    <p>Dijital dünyada kendi görsel dilini oluştur.</p>
+    <span class="card-link">Tasarla ↗</span>
+  </button>
+
+  <button class="category-card" data-category="Broşür ve El İlanı">
+    <span class="category-number">03</span>
+    <span class="category-icon">▤</span>
+    <h3>Broşür ve El İlanı</h3>
+    <p>Mesajını yaratıcı düzenlerle anlat.</p>
+    <span class="card-link">Tasarla ↗</span>
+  </button>
+
+  <button class="category-card" data-category="Logo ve Marka Grafikleri">
+    <span class="category-number">04</span>
+    <span class="category-icon">◇</span>
+    <h3>Logo ve Marka</h3>
+    <p>Markan için görsel konseptler keşfet.</p>
+    <span class="card-link">Tasarla ↗</span>
+  </button>
+
+  <button class="category-card" data-category="Kapak ve Editoryal Tasarım">
+    <span class="category-number">05</span>
+    <span class="category-icon">▣</span>
+    <h3>Kapak Tasarımı</h3>
+    <p>Hikâyene uygun özgün kapak fikirleri üret.</p>
+    <span class="card-link">Tasarla ↗</span>
+  </button>
+
+  <button class="category-card" data-category="Kartvizit ve Davetiye">
+    <span class="category-number">06</span>
+    <span class="category-icon">✉</span>
+    <h3>Davet ve Kartvizit</h3>
+    <p>Özel anlar ve markalar için tasarımlar.</p>
+    <span class="card-link">Tasarla ↗</span>
+  </button>
+
+  <button class="category-card" data-category="Ambalaj Tasarımı">
+    <span class="category-number">07</span>
+    <span class="category-icon">□</span>
+    <h3>Ambalaj Tasarımı</h3>
+    <p>Ürünlerine yaratıcı bir görünüm kazandır.</p>
+    <span class="card-link">Tasarla ↗</span>
+  </button>
+
+</div>
+    </section>
+
+    <section class="how-section" id="nasil-calisir">
+      <p class="eyebrow">YARATICI YOLCULUĞUN</p>
+      <h2>Fikrinden tasarıma,<br>üç basit adımda.</h2>
+
+      <div class="steps">
+        <div class="step">
+          <span>01</span>
+          <h3>Fikrini anlat</h3>
+          <p>Nasıl bir tasarım istediğini belirle.</p>
+        </div>
+
+        <div class="step">
+          <span>02</span>
+          <h3>Tarzını seç</h3>
+          <p>Renkleri, atmosferi ve tasarım stilini keşfet.</p>
+        </div>
+
+        <div class="step">
+          <span>03</span>
+          <h3>Tasarımını keşfet</h3>
+          <p>Alternatifleri incele ve fikrini geliştir.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="start-section" id="olustur">
+      <p class="eyebrow">YARATMAYA HAZIR MISIN?</p>
+      <h2>Hayalindeki tasarım<br>bir adım uzağında.</h2>
+      <p>Yaratıcı yolculuğuna İZGE ile başla.</p>
+
+      <button class="primary-button" id="startButton">
+        Hemen Başla ↗
+      </button>
+    </section>
+
+  </main>
+
+  <footer id="hakkinda">
+   <a href="#" class="logo footer-logo" aria-label="İZGE ana sayfa">
+  <img src="logo.png" alt="İZGE Logo">
+</a>
+    <p>Yaratıcılığın yapay zekâ ile buluştuğu yer.</p>
+    <span>© 2026 İZGE</span>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

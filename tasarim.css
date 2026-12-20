@@ -1,0 +1,235 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f2eb;
+  color: #292824;
+}
+
+.header {
+  height: 85px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e5e0d6;
+}
+
+.logo {
+  color: #292824;
+  text-decoration: none;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.logo span {
+  color: #b99a68;
+  font-size: 19px;
+  margin-left: 5px;
+}
+
+.back-link {
+  text-decoration: none;
+  color: #555149;
+  font-size: 14px;
+}
+
+.container {
+  width: min(760px, 90%);
+  margin: 55px auto;
+}
+
+.step-info {
+  display: flex;
+  justify-content: space-between;
+  color: #8c826f;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 13px;
+}
+
+.progress {
+  height: 3px;
+  background: #e4ded2;
+  margin-bottom: 55px;
+}
+
+.progress-fill {
+  width: 33.33%;
+  height: 100%;
+  background: #b99a68;
+}
+
+.eyebrow {
+  color: #a78a5d;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: bold;
+  margin-bottom: 17px;
+}
+
+.intro h1 {
+  font-size: clamp(34px, 6vw, 48px);
+  line-height: 1.15;
+  letter-spacing: -2px;
+  margin-bottom: 17px;
+  font-weight: 700;
+}
+
+.intro h1 span {
+  color: #b99a68;
+}
+
+.intro > p:last-child {
+  color: #777268;
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 570px;
+}
+
+.form-card {
+  background: #fffefa;
+  padding: 38px;
+  margin-top: 38px;
+  border: 1px solid #e9e4da;
+  border-radius: 5px;
+}
+
+.field {
+  margin-bottom: 27px;
+}
+
+.field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 11px;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #e3ded4;
+  border-radius: 3px;
+  background: #fffefa;
+  color: #292824;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: #b99a68;
+}
+
+.field textarea {
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: #aaa49a;
+}
+
+.continue-button {
+  width: 100%;
+  padding: 17px;
+  border: none;
+  background: #292824;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  transition: background 0.2s;
+}
+
+.continue-button:hover {
+  background: #a78a5d;
+}
+
+.bottom-note {
+  text-align: center;
+  margin-top: 35px;
+  color: #aaa49a;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 0 5%;
+  }
+
+  .container {
+    margin: 35px auto;
+  }
+
+  .form-card {
+    padding: 23px;
+  }
+
+  .progress {
+    margin-bottom: 38px;
+  }
+}
+.logo img {
+  width: 150px;
+  height: 65px;
+  object-fit: contain;
+  display: block;
+}
+
+/* Tasarım oluşturma sayfası - Mobil uyumluluk */
+
+@media (max-width: 768px) {
+  .container,
+  .form-container,
+  .design-container {
+    width: 92%;
+    max-width: 100%;
+    margin: 30px auto;
+    padding: 22px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  input,
+  select,
+  textarea {
+    width: 100%;
+    max-width: 100%;
+    font-size: 16px;
+  }
+
+  button {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .container,
+  .form-container,
+  .design-container {
+    padding: 17px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+}

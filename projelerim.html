@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İZGE | Projelerim</title>
+  <link rel="stylesheet" href="projelerim.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">
+  <img src="logo.png" alt="İZGE Logo">
+</a>
+    <nav>
+      <a href="index.html">Ana Sayfa</a>
+      <a href="tasarim.html">Yeni Tasarım Oluştur</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">KİŞİSEL ÇALIŞMA ALANIN</p>
+      <h1>Projelerim<span>.</span></h1>
+      <p>Hazırladığın tasarımları burada görebilir ve yönetebilirsin.</p>
+    </section>
+
+    <section class="project-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">ARŞİVİN</p>
+          <h2>Kaydedilen çalışmalar</h2>
+        </div>
+        <a href="tasarim.html" class="new-button">+ Yeni Proje</a>
+      </div>
+
+      <div id="projectList" class="project-grid"></div>
+
+      <div id="emptyMessage" class="empty-message" hidden>
+        <h3>Henüz kayıtlı projen yok.</h3>
+        <p>İlk tasarımını oluşturarak çalışmalarını burada biriktirmeye başla.</p>
+        <a href="tasarim.html" class="empty-button">İlk Tasarımını Oluştur</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    İZGE · Fikrinden tasarıma.
+  </footer>
+
+  <script src="projelerim.js"></script>
+</body>
+</html>

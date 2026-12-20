@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İZGE | Tasarım Önerileri</title>
+  <link rel="stylesheet" href="sonuc.css">
+</head>
+<body>
+
+<header class="header">
+<a href="index.html" class="logo">
+  <img src="logo.png" alt="İZGE Logo">
+</a>
+  <a href="stil-sec.html" class="back-link">← Önceki Adım</a>
+</header>
+
+<main class="container">
+
+  <div class="step-info">
+    <span>03 / 03</span>
+    <span>TASARIM SÜRECİ</span>
+  </div>
+
+  <div class="progress">
+    <div class="progress-fill"></div>
+  </div>
+
+  <section class="intro">
+    <p class="eyebrow">TASARIM ÖNERİLERİN HAZIR</p>
+    <h1>Fikrinin görsel <span>dünyası.</span></h1>
+    <p>Seçimlerinden yola çıkarak senin için bir tasarım yol haritası hazırladık.</p>
+  </section>
+
+  <section class="summary-card">
+    <div class="section-top">
+      <div>
+        <p class="eyebrow">PROJE ÖZETİ</p>
+        <h2 id="projectName">Tasarım Projem</h2>
+      </div>
+      <span class="status">TASARIM ÖZETİ</span>
+    </div>
+
+    <div class="summary-grid">
+      <div>
+        <span class="detail-label">Kategori</span>
+        <p id="projectCategory">-</p>
+      </div>
+      <div>
+        <span class="detail-label">Amaç</span>
+        <p id="projectPurpose">-</p>
+      </div>
+      <div>
+        <span class="detail-label">Görsel Stil</span>
+        <p id="projectStyle">-</p>
+      </div>
+      <div>
+        <span class="detail-label">Renk Tercihi</span>
+        <p id="projectColor">-</p>
+      </div>
+    </div>
+
+    <div class="description-box">
+      <span class="detail-label">Tasarım Açıklaması</span>
+      <p id="projectDescription">-</p>
+    </div>
+  </section>
+
+  <section class="content-section">
+    <p class="eyebrow">01 / RENK PALETİ</p>
+    <h2>Tasarımının renk dünyası</h2>
+    <p class="section-description">Seçtiğin tarza uygun önerilen renkler.</p>
+
+    <div class="palette" id="palette"></div>
+  </section>
+
+  <section class="content-section">
+    <p class="eyebrow">02 / TİPOGRAFİ</p>
+    <h2>Yazı karakteri önerileri</h2>
+    <p class="section-description">Tasarımında kullanabileceğin yazı karakterleri.</p>
+
+    <div class="font-grid" id="fontSuggestions"></div>
+  </section>
+
+  <section class="content-section">
+    <p class="eyebrow">03 / TASARIM KONSEPTLERİ</p>
+    <h2>Üç farklı yaratıcı yaklaşım</h2>
+    <p class="section-description">Projen için üç farklı görsel yön.</p>
+
+    <div class="concept-grid">
+
+      <article class="concept-card">
+        <div class="concept-preview concept-one">
+          <span>01</span>
+          <strong>SADELİK<br>GÜÇTÜR.</strong>
+          <small>MINIMAL YAKLAŞIM</small>
+        </div>
+        <div class="concept-info">
+          <h3>Sade ve Dengeli</h3>
+          <p>Geniş boşluklar, net tipografi ve dengeli kompozisyon.</p>
+        </div>
+      </article>
+
+      <article class="concept-card">
+        <div class="concept-preview concept-two">
+          <span>02</span>
+          <strong>YENİ<br>BİR BAKIŞ.</strong>
+          <small>MODERN YAKLAŞIM</small>
+        </div>
+        <div class="concept-info">
+          <h3>Modern ve Dinamik</h3>
+          <p>Güçlü kontrastlar, geometrik biçimler ve dikkat çekici düzen.</p>
+        </div>
+      </article>
+
+      <article class="concept-card">
+        <div class="concept-preview concept-three">
+          <span>03</span>
+          <strong>İZ<br>BIRAK.</strong>
+          <small>YARATICI YAKLAŞIM</small>
+        </div>
+        <div class="concept-info">
+          <h3>Özgün ve Deneysel</h3>
+          <p>Cesur renkler, farklı yerleşimler ve karakterli detaylar.</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="final-card">
+    <p class="eyebrow">SONRAKİ ADIM</p>
+    <h2>Fikrini tasarıma dönüştürmeye hazır mısın?</h2>
+    <p>Proje özetini bilgisayarına kaydedebilir, tasarım sürecine daha sonra devam edebilirsin.</p>
+
+    <button id="saveButton" class="save-button">
+      Proje Özetini Kaydet ↓
+    </button>
+  </section>
+
+  <p class="bottom-note">İZGE · Fikrinden tasarıma.</p>
+
+</main>
+
+<script src="sonuc.js"></script>
+
+<section class="ai-studio">
+  <div class="ai-studio-heading">
+    <p>İZGE AI CREATIVE STUDIO</p>
+    <h2>Tasarımını Görselleştir</h2>
+    <span>Fikrini yapay zekâ ile üç farklı tasarıma dönüştür.</span>
+  </div>
+
+  <button id="generateAIButton" type="button">
+    3 Tasarım Alternatifi Oluştur
+  </button>
+
+  <p id="aiStatus" aria-live="polite"></p>
+
+  <div id="aiResults" class="ai-results"></div>
+
+  <button id="saveAIButton" type="button" disabled>
+    Seçtiğim Tasarımı Projeme Kaydet
+  </button>
+</section>
+
+<style>
+.ai-studio {
+  max-width: 1100px;
+  margin: 70px auto;
+  padding: 45px;
+  background: #f4f0e9;
+  border: 1px solid #e5ded2;
+  border-radius: 20px;
+  color: #25231f;
+}
+
+.ai-studio-heading {
+  margin-bottom: 30px;
+}
+
+.ai-studio-heading p {
+  letter-spacing: 3px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.ai-studio-heading h2 {
+  font-size: 34px;
+  margin: 12px 0;
+}
+
+.ai-studio-heading span {
+  color: #77716a;
+}
+
+#generateAIButton,
+#saveAIButton {
+  padding: 15px 25px;
+  border: 1px solid #25231f;
+  background: #25231f;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+#generateAIButton:hover,
+#saveAIButton:not(:disabled):hover {
+  background: #514a40;
+}
+
+#generateAIButton:disabled,
+#saveAIButton:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+#aiStatus {
+  margin: 22px 0;
+  color: #625b51;
+  font-size: 14px;
+}
+
+.ai-results {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin: 30px 0;
+}
+
+.ai-design-card {
+  background: #fff;
+  color: #25231f;
+  padding: 14px;
+  border: 2px solid transparent;
+  border-radius: 14px;
+  transition: .25s ease;
+}
+
+.ai-design-card:hover {
+  box-shadow: 0 12px 30px rgba(0,0,0,.07);
+}
+
+.ai-design-card.selected {
+  border-color: #25231f;
+}
+
+.ai-design-card img {
+  width: 100%;
+  display: block;
+  border-radius: 9px;
+}
+
+.ai-design-card h3 {
+  color: #25231f;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin: 18px 0 12px;
+}
+
+.ai-design-card button {
+  width: 100%;
+  padding: 12px;
+  background: #f4f0e9;
+  color: #25231f;
+  border: 1px solid #ded7cc;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.ai-design-card.selected button {
+  background: #25231f;
+  color: white;
+}
+
+@media (max-width: 700px) {
+  .ai-studio {
+    margin: 40px 15px;
+    padding: 24px;
+  }
+
+  .ai-results {
+    grid-template-columns: 1fr;
+  }
+
+  .ai-studio-heading h2 {
+    font-size: 27px;
+  }
+}
+</style>
+
+<script src="ai-studio.js"></script>
+</body>
+</html>
