@@ -1,171 +1,228 @@
 
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --zemin: #f5f2eb;
+    --koyu: #292825;
+    --ikincil: #77736c;
+    --cizgi: #d8d2c7;
+    --beyaz: #fcfbf8;
+    --altin-1: #a66b00;
+    --altin-2: #d99a00;
 }
 
 body {
-  min-height: 100vh;
-  background: #f3f0e9;
-  color: #25241f;
-  font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: var(--zemin);
+    color: var(--koyu);
+    font-family: "Myriad Pro", "Myriad Set Pro", "Segoe UI", Arial, sans-serif;
 }
 
 .header {
-  height: 90px;
-  padding: 0 7%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+    min-height: 82px;
+    padding: 12px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--cizgi);
 }
 
 .logo img {
-  width: 150px;
-  height: 65px;
-  object-fit: contain;
-  display: block;
+    width: 105px;
+    height: auto;
+    object-fit: contain;
+    display: block;
 }
 
 .back-link {
-  color: #33312b;
-  text-decoration: none;
-  font-size: 14px;
+    color: var(--ikincil);
+    text-decoration: none;
+    font-size: 13px;
+    transition: color .2s;
+}
+
+.back-link:hover {
+    color: var(--altin-1);
 }
 
 .auth-container {
-  min-height: calc(100vh - 90px);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 35px 20px 70px;
+    min-height: calc(100vh - 82px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 55px 20px 70px;
 }
 
 .auth-card {
-  width: 100%;
-  max-width: 460px;
-  background: #fffefa;
-  padding: 48px;
-  border: 1px solid #e6e0d5;
-  border-radius: 18px;
-  box-shadow: 0 15px 45px rgba(40, 35, 25, 0.06);
+    width: 100%;
+    max-width: 455px;
+    background: var(--beyaz);
+    padding: 45px;
+    border: 1px solid var(--cizgi);
+    border-radius: 2px;
+    box-shadow: 0 12px 35px rgba(41, 40, 37, .045);
 }
 
 .eyebrow {
-  font-size: 10px;
-  letter-spacing: 3px;
-  color: #9a8058;
-  font-weight: bold;
+    display: inline-block;
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    color: var(--altin-1);
 }
 
 .auth-heading h1 {
-  font-size: 32px;
-  margin-top: 18px;
-  margin-bottom: 10px;
-  font-weight: 500;
+    font-size: 34px;
+    margin-top: 20px;
+    margin-bottom: 12px;
+    font-weight: 500;
+    letter-spacing: -.7px;
 }
 
 .auth-heading p {
-  color: #77736b;
-  font-size: 14px;
-  line-height: 1.6;
+    color: var(--ikincil);
+    font-size: 14px;
+    line-height: 1.7;
 }
 
 .auth-tabs {
-  display: flex;
-  gap: 10px;
-  margin: 30px 0;
-  border-bottom: 1px solid #e8e3da;
+    display: flex;
+    gap: 25px;
+    margin: 32px 0;
+    border-bottom: 1px solid var(--cizgi);
 }
 
 .tab {
-  flex: 1;
-  border: none;
-  background: transparent;
-  padding: 13px;
-  color: #88847b;
-  cursor: pointer;
-  font-size: 14px;
+    position: relative;
+    flex: 1;
+    border: none;
+    background: transparent;
+    padding: 13px 5px;
+    color: #89857d;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 14px;
+    transition: color .2s;
+}
+
+.tab:hover {
+    color: var(--koyu);
 }
 
 .tab.active {
-  color: #25241f;
-  border-bottom: 2px solid #9a8058;
-  font-weight: bold;
+    color: var(--koyu);
+    font-weight: 600;
+}
+
+.tab.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(120deg, #a66b00, #d99a00);
 }
 
 .form-group {
-  margin-bottom: 20px;
+    margin-bottom: 21px;
 }
 
 .form-group label {
-  display: block;
-  margin-bottom: 9px;
-  font-size: 13px;
-  font-weight: bold;
+    display: block;
+    margin-bottom: 9px;
+    font-size: 13px;
+    font-weight: 600;
 }
 
 .form-group input {
-  width: 100%;
-  padding: 15px;
-  border: 1px solid #ded9cf;
-  border-radius: 8px;
-  background: #fff;
-  font-size: 14px;
-  outline: none;
+    width: 100%;
+    padding: 15px;
+    border: 1px solid var(--cizgi);
+    border-radius: 0;
+    background: #fff;
+    color: var(--koyu);
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color .2s, box-shadow .2s;
+}
+
+.form-group input::placeholder {
+    color: #aaa59b;
 }
 
 .form-group input:focus {
-  border-color: #9a8058;
+    border-color: var(--altin-1);
+    box-shadow: 0 0 0 2px rgba(166, 107, 0, .07);
 }
 
 .submit-button {
-  width: 100%;
-  padding: 16px;
-  margin-top: 8px;
-  border: none;
-  border-radius: 8px;
-  background: #282720;
-  color: white;
-  font-size: 14px;
-  cursor: pointer;
-  transition: 0.2s;
+    width: 100%;
+    padding: 16px;
+    margin-top: 8px;
+    border: 1px solid var(--koyu);
+    border-radius: 0;
+    background: var(--koyu);
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: .25s;
 }
 
 .submit-button:hover {
-  background: #9a8058;
+    background: linear-gradient(120deg, #a66b00, #d99a00);
+    border-color: var(--altin-1);
+    color: white;
 }
 
 .auth-message {
-  min-height: 22px;
-  margin-top: 15px;
-  font-size: 13px;
-  text-align: center;
-  line-height: 1.5;
+    min-height: 22px;
+    margin-top: 15px;
+    font-size: 13px;
+    text-align: center;
+    line-height: 1.5;
 }
 
 .bottom-note {
-  margin-top: 30px;
-  color: #99948a;
-  font-size: 11px;
-  text-align: center;
-  line-height: 1.6;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid var(--cizgi);
+    color: var(--ikincil);
+    font-size: 11px;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.bottom-note::after {
+    content: " ✦";
+    color: var(--koyu);
+    font-size: 14px;
+    margin-left: 4px;
 }
 
 [hidden] {
-  display: none !important;
+    display: none !important;
 }
 
 @media (max-width: 500px) {
-  .auth-card {
-    padding: 30px 22px;
-  }
+    .auth-card {
+        padding: 32px 23px;
+    }
 
-  .auth-heading h1 {
-    font-size: 27px;
-  }
+    .auth-heading h1 {
+        font-size: 28px;
+    }
 
-  .header {
-    padding: 0 5%;
-  }
+    .header {
+        padding: 12px 5%;
+    }
+
+    .auth-container {
+        padding: 35px 16px 50px;
+    }
 }

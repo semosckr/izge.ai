@@ -8,10 +8,25 @@ let selectedImage = "";
 
 const AI_URL = "https://izge-ai.semosckr.workers.dev";
 
+// Birbirinden farklı 9 tasarım yaklaşımı
 const variations = [
-  "Create an elegant professional graphic design with a refined composition.",
-  "Create a creative alternative with a different layout and distinctive visual hierarchy.",
-  "Create a bold artistic alternative with a unique and memorable composition."
+  "Create a minimal graphic design concept with generous whitespace, simple shapes and elegant typography.",
+
+  "Create a modern graphic design concept using bold geometric forms, strong contrast and an asymmetrical layout.",
+
+  "Create a retro-inspired graphic design with vintage composition, nostalgic visual elements and expressive typography.",
+
+  "Create an editorial graphic design with a magazine-inspired layout, carefully arranged text and visual hierarchy.",
+
+  "Create an artistic graphic design with abstract shapes, experimental composition and creative details.",
+
+  "Create a premium and refined graphic design with balanced spacing, subtle details and sophisticated typography.",
+
+  "Create a colorful and energetic graphic design with expressive shapes, dynamic composition and vivid visual elements.",
+
+  "Create a clean corporate graphic design with structured alignment, clear typography and a professional layout.",
+
+  "Create an unconventional creative graphic design with an unexpected composition, distinctive visual hierarchy and original artistic direction."
 ];
 
 generateButton.addEventListener("click", async () => {
@@ -38,14 +53,15 @@ generateButton.addEventListener("click", async () => {
     Preferred style: ${brief.style || ""}
     Preferred colors: ${brief.color || ""}
 
-    Create a polished, professional graphic design concept.
-    Follow the user's description carefully.
+    Create a polished graphic design concept based on the user's project.
+    Carefully follow the project description, selected style and color preferences.
+    Make the result visually distinct and suitable for the requested design category.
   `;
 
   try {
     for (let i = 0; i < variations.length; i++) {
       statusText.textContent =
-        `Alternatif ${i + 1}/3 hazırlanıyor. Lütfen bekle...`;
+        `${i + 1}/9 tasarım hazırlanıyor. Lütfen bekle...`;
 
       const response = await fetch(AI_URL, {
         method: "POST",
@@ -71,18 +87,20 @@ generateButton.addEventListener("click", async () => {
       image.alt = `İZGE tasarım alternatifi ${i + 1}`;
 
       const heading = document.createElement("h3");
-      heading.textContent = `ALTERNATİF 0${i + 1}`;
+      heading.textContent =
+        `TASARIM ALTERNATİFİ 0${i + 1}`;
 
       const chooseButton = document.createElement("button");
       chooseButton.type = "button";
       chooseButton.className = "choose-design-button";
-      chooseButton.textContent = "Bu Tasarımı Seç";
+      chooseButton.textContent = "Bu tasarımı seç";
 
       chooseButton.addEventListener("click", () => {
         document.querySelectorAll(".ai-design-card").forEach(item => {
           item.classList.remove("selected");
+
           const button = item.querySelector(".choose-design-button");
-          button.textContent = "Bu Tasarımı Seç";
+          button.textContent = "Bu tasarımı seç";
         });
 
         card.classList.add("selected");
@@ -92,7 +110,7 @@ generateButton.addEventListener("click", async () => {
         saveButton.disabled = false;
 
         statusText.textContent =
-          `Alternatif 0${i + 1} seçildi. Artık projen olarak kaydedebilirsin.`;
+          `Tasarım alternatifi 0${i + 1} seçildi. Projene kaydedebilirsin.`;
       });
 
       card.append(image, heading, chooseButton);
@@ -100,7 +118,7 @@ generateButton.addEventListener("click", async () => {
     }
 
     statusText.textContent =
-      "Üç tasarım alternatifi hazır! Beğendiğin tasarımı seç.";
+      "9 tasarım alternatifi hazır! Beğendiğin tasarımı seç.";
 
   } catch (error) {
     statusText.textContent =

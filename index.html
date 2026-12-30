@@ -2,208 +2,249 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="İZGE - Yapay zekâ destekli yaratıcı tasarım stüdyosu.">
-  <title>İZGE | Yaratıcı Tasarım Stüdyosu</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İZGE | Yaratıcı Tasarım Stüdyosu</title>
+    <link rel="stylesheet" href="style.css?v=5">
 </head>
-
 <body>
-  <header class="navbar">
-    <a href="#" class="logo" aria-label="İZGE ana sayfa">
-  <img src="logo.png" alt="İZGE Logo">
-</a>
 
-    <nav>
-      <a href="#kesfet">Keşfet</a>
-      <a href="#nasil-calisir">Nasıl Çalışır?</a>
-      <a href="#hakkinda">Hakkımızda</a>
- 
-    </nav>
-
-    <div class="user-menu" id="userMenu">
-      <a href="giris.html" class="login-link" id="loginLink">Giriş Yap</a>
-
-      <div class="profile-area" id="profileArea" hidden>
-        <button class="profile-button" id="profileButton" type="button">
-          <span class="profile-icon"> S </span>
-          <span id="userName"></span>
-          <span class="profile-arrow"></span>
-        </button>
-
-        <div class="profile-dropdown" id="profileDropdown" hidden>
-          <a href="projelerim.html">Projelerim</a>
-          <button id="logoutButton" type="button">Çıkış Yap</button>
-        </div>
-      </div>
-    </div>
-
-  </header>
-
-
-  <main>
-
-    <section class="hero">
-      <div class="hero-content">
-        <p class="eyebrow">YARATICILIĞIN YENİ HÂLİ</p>
-
-        <h1>
-          Fikirlerini<br>
-          <span>tasarıma</span> dönüştür.
-        </h1>
-
-        <p class="hero-description">
-          Yaratıcı fikirlerini yapay zekâ ile keşfet.
-          Kendi tarzını oluştur, farklı tasarım alternatiflerini
-          dene ve hayal ettiğin tasarıma ulaş.
-        </p>
-
-        <a href="#olustur" class="primary-button">
-          Tasarımını Oluştur <span>↗</span>
+    <header class="ust-menu">
+        <a href="index.html" class="logo">
+            <img src="logo.png" alt="İZGE">
         </a>
 
-        <p class="hero-note">FİKRİN. TARZIN. TASARIMIN.</p>
-      </div>
+        <nav>
+            <a href="#kesfet">Tasarım Alanları</a>
+            <a href="#nasil-calisir">Nasıl Çalışır?</a>
+            <a href="#hakkinda">Hakkımızda</a>
+        </nav>
 
-      <div class="hero-visual">
-        <div class="visual-label">01 / YARATICI KEŞİF</div>
+        <div class="menu-kullanici">
+            <a href="giris.html" id="loginLink">Giriş Yap</a>
 
-        <div class="poster">
-          <span class="poster-small">İZGE YARATICI TASARIM STÜDYOSU</span>
+            <div id="profileArea" class="profil-alani" style="display:none;">
+                <button id="profileButton">
+                    <span id="userName"></span>
+                    <span>⌄</span>
+                </button>
 
-          <h2>
-            KENDİ<br>
-            TARZINI<br>
-            <i>YARAT.</i>
-          </h2>
+                <div id="profileDropdown" class="profil-acilir" style="display:none;">
+                    <a href="projelerim.html">Projelerim</a>
+                    <button id="logoutButton">Çıkış Yap</button>
+                </div>
+            </div>
+        </div>
+    </header>
 
-          <span class="poster-bottom">
-            SINIRSIZ YARATICILIK — 2026
-          </span>
+    <main>
+
+        
+<!-- ANA GİRİŞ -->
+<section class="ana-giris">
+
+    <div class="giris-sol">
+
+        <span class="kucuk-baslik">
+            İZGE · YARATICI TASARIM STÜDYOSU
+            <span class="altin-yildiz">✦</span>
+        </span>
+
+        <h1>
+            Tasarımda<br>
+            <span class="baslik-altin">yeni bakış</span>
+        </h1>
+
+        <p>
+            Bir tasarım fikrin mi var? İZGE ile düşünceni
+            görsel bir çalışmaya dönüştür. Fikrini anlat,
+            tarzını seç ve tasarımını oluşturmaya başla.
+        </p>
+
+        <a href="tasarim.html" class="ana-buton" id="startButton">
+            Tasarımını Oluştur <span>↗</span>
+        </a>
+
+        <div class="giris-alt-yazi">
+            Fikrinden tasarımına, adım adım.
+            <span class="altin-yildiz">✧</span>
         </div>
 
-        <div class="visual-caption">
-          Bir fikir, sonsuz olasılık.
+    </div>
+
+    <div class="giris-sag">
+        <div class="izge-kompozisyon">
+
+            <span class="izge-numara">
+                İZGE — 001 / DESIGN STUDIO
+            </span>
+
+            <div class="izge-sekil izge-sekil-1"></div>
+            <div class="izge-sekil izge-sekil-2"></div>
+            <div class="izge-sekil izge-sekil-3"></div>
+
+            <div class="izge-cizgi izge-cizgi-1"></div>
+            <div class="izge-cizgi izge-cizgi-2"></div>
+
+            <div class="izge-yildiz">✦</div>
+
+            <span class="izge-kose">✳</span>
+
+            <span class="izge-imza">
+                YARATICI TASARIM STÜDYOSU
+            </span>
+
         </div>
-      </div>
-    </section>
+    </div>
 
-    <section class="categories" id="kesfet">
-      <div class="section-heading">
-        <p class="eyebrow">TASARIM DÜNYASINI KEŞFET</p>
-        <h2>Her fikir bir tasarımla başlar.</h2>
-        <p>İlk adımını seç ve yaratıcı sürecini başlat.</p>
-      </div>
+</section>
 
-      <div class="category-grid">
 
-  <button class="category-card" data-category="Afiş ve Poster">
-    <span class="category-number">01</span>
-    <span class="category-icon">✳</span>
-    <h3>Afiş ve Poster</h3>
-    <p>Fikirlerini etkileyici afişlere dönüştür.</p>
-    <span class="card-link">Tasarla ↗</span>
-  </button>
+        <!-- TASARIM ALANLARI -->
+        <section class="kesfet" id="kesfet">
+            <div class="bolum-baslik">
+                <div>
+                    <span class="kucuk-baslik">
+                        02 / KEŞFET
+                        <span class="altin-yildiz">✧</span>
+                    </span>
+                    <h2>Ne tasarlamak<br>istiyorsun?</h2>
+                </div>
 
-  <button class="category-card" data-category="Sosyal Medya Tasarımı">
-    <span class="category-number">02</span>
-    <span class="category-icon">▧</span>
-    <h3>Sosyal Medya</h3>
-    <p>Dijital dünyada kendi görsel dilini oluştur.</p>
-    <span class="card-link">Tasarla ↗</span>
-  </button>
+                <p>
+                    İhtiyacına uygun tasarım alanını seç.
+                    Kendi görsel dünyanı oluşturmaya başla.
+                </p>
+            </div>
 
-  <button class="category-card" data-category="Broşür ve El İlanı">
-    <span class="category-number">03</span>
-    <span class="category-icon">▤</span>
-    <h3>Broşür ve El İlanı</h3>
-    <p>Mesajını yaratıcı düzenlerle anlat.</p>
-    <span class="card-link">Tasarla ↗</span>
-  </button>
+            <div class="tasarim-listesi">
 
-  <button class="category-card" data-category="Logo ve Marka Grafikleri">
-    <span class="category-number">04</span>
-    <span class="category-icon">◇</span>
-    <h3>Logo ve Marka</h3>
-    <p>Markan için görsel konseptler keşfet.</p>
-    <span class="card-link">Tasarla ↗</span>
-  </button>
+                <a href="tasarim.html?kategori=Afiş%20ve%20Poster"
+                   class="tasarim-satiri satir-buyuk"
+                   data-category="Afiş ve Poster">
+                    <span class="sira">01</span>
+                    <span class="tasarim-adi">Afiş ve Poster</span>
+                    <span class="tasarim-isaret">↗</span>
+                </a>
 
-  <button class="category-card" data-category="Kapak ve Editoryal Tasarım">
-    <span class="category-number">05</span>
-    <span class="category-icon">▣</span>
-    <h3>Kapak Tasarımı</h3>
-    <p>Hikâyene uygun özgün kapak fikirleri üret.</p>
-    <span class="card-link">Tasarla ↗</span>
-  </button>
+                <a href="tasarim.html?kategori=Sosyal%20Medya%20Tasarımı"
+                   class="tasarim-satiri"
+                   data-category="Sosyal Medya Tasarımı">
+                    <span class="sira">02</span>
+                    <span class="tasarim-adi">Sosyal Medya Tasarımı</span>
+                    <span class="tasarim-isaret">↗</span>
+                </a>
 
-  <button class="category-card" data-category="Kartvizit ve Davetiye">
-    <span class="category-number">06</span>
-    <span class="category-icon">✉</span>
-    <h3>Davet ve Kartvizit</h3>
-    <p>Özel anlar ve markalar için tasarımlar.</p>
-    <span class="card-link">Tasarla ↗</span>
-  </button>
+                <a href="tasarim.html?kategori=Broşür%20ve%20El%20İlanı"
+                   class="tasarim-satiri"
+                   data-category="Broşür ve El İlanı">
+                    <span class="sira">03</span>
+                    <span class="tasarim-adi">Broşür ve El İlanı</span>
+                    <span class="tasarim-isaret">↗</span>
+                </a>
 
-  <button class="category-card" data-category="Ambalaj Tasarımı">
-    <span class="category-number">07</span>
-    <span class="category-icon">□</span>
-    <h3>Ambalaj Tasarımı</h3>
-    <p>Ürünlerine yaratıcı bir görünüm kazandır.</p>
-    <span class="card-link">Tasarla ↗</span>
-  </button>
+                <a href="tasarim.html?kategori=Logo%20ve%20Marka%20Grafikleri"
+                   class="tasarim-satiri"
+                   data-category="Logo ve Marka Grafikleri">
+                    <span class="sira">04</span>
+                    <span class="tasarim-adi">Logo ve Marka Grafikleri</span>
+                    <span class="tasarim-isaret">↗</span>
+                </a>
 
-</div>
-    </section>
+                <a href="tasarim.html?kategori=Kapak%20ve%20Editoryal%20Tasarım"
+                   class="tasarim-satiri"
+                   data-category="Kapak ve Editoryal Tasarım">
+                    <span class="sira">05</span>
+                    <span class="tasarim-adi">Kapak ve Editoryal Tasarım</span>
+                    <span class="tasarim-isaret">↗</span>
+                </a>
 
-    <section class="how-section" id="nasil-calisir">
-      <p class="eyebrow">YARATICI YOLCULUĞUN</p>
-      <h2>Fikrinden tasarıma,<br>üç basit adımda.</h2>
+                <a href="tasarim.html?kategori=Kartvizit%20ve%20Davetiye"
+                   class="tasarim-satiri"
+                   data-category="Kartvizit ve Davetiye">
+                    <span class="sira">06</span>
+                    <span class="tasarim-adi">Kartvizit ve Davetiye</span>
+                    <span class="tasarim-isaret">↗</span>
+                </a>
 
-      <div class="steps">
-        <div class="step">
-          <span>01</span>
-          <h3>Fikrini anlat</h3>
-          <p>Nasıl bir tasarım istediğini belirle.</p>
-        </div>
+                <a href="tasarim.html?kategori=Ambalaj%20Tasarımı"
+                   class="tasarim-satiri"
+                   data-category="Ambalaj Tasarımı">
+                    <span class="sira">07</span>
+                    <span class="tasarim-adi">Ambalaj Tasarımı</span>
+                    <span class="tasarim-isaret">↗</span>
+                </a>
 
-        <div class="step">
-          <span>02</span>
-          <h3>Tarzını seç</h3>
-          <p>Renkleri, atmosferi ve tasarım stilini keşfet.</p>
-        </div>
+            </div>
+        </section>
 
-        <div class="step">
-          <span>03</span>
-          <h3>Tasarımını keşfet</h3>
-          <p>Alternatifleri incele ve fikrini geliştir.</p>
-        </div>
-      </div>
-    </section>
+        <!-- NASIL ÇALIŞIR -->
+        <section class="surec" id="nasil-calisir">
+            <div class="surec-baslik">
+                <span class="kucuk-baslik">
+                    03 / TASARIM SÜRECİ
+                    <span class="altin-yildiz">✦</span>
+                </span>
+                <h2>Üç adımda<br>tasarımına ulaş.</h2>
+            </div>
 
-    <section class="start-section" id="olustur">
-      <p class="eyebrow">YARATMAYA HAZIR MISIN?</p>
-      <h2>Hayalindeki tasarım<br>bir adım uzağında.</h2>
-      <p>Yaratıcı yolculuğuna İZGE ile başla.</p>
+            <div class="surec-adimlari">
+                <div class="surec-adim">
+                    <span>01 <span class="altin-yildiz">✧</span></span>
+                    <h3>Fikrini Anlat</h3>
+                    <p>Nasıl bir tasarım istediğini ve amacını belirle.</p>
+                </div>
 
-      <button class="primary-button" id="startButton">
-        Hemen Başla ↗
-      </button>
-    </section>
+                <div class="surec-cizgi"></div>
 
-  </main>
+                <div class="surec-adim">
+                    <span>02 <span class="altin-yildiz">✧</span></span>
+                    <h3>Tarzını Seç</h3>
+                    <p>Renkleri ve tasarım yaklaşımını kendine göre belirle.</p>
+                </div>
 
-  <footer id="hakkinda">
-   <a href="#" class="logo footer-logo" aria-label="İZGE ana sayfa">
-  <img src="logo.png" alt="İZGE Logo">
-</a>
-    <p>Yaratıcılığın yapay zekâ ile buluştuğu yer.</p>
-    <span>© 2026 İZGE</span>
-  </footer>
+                <div class="surec-cizgi"></div>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+                <div class="surec-adim">
+                    <span>03 <span class="altin-yildiz">✧</span></span>
+                    <h3>Tasarımını Oluştur</h3>
+                    <p>Yapay zekâ desteğiyle tasarımını görselleştir.</p>
+                </div>
+            </div>
+        </section>
 
-  <script src="script.js"></script>
+        <!-- HAKKIMIZDA -->
+        <section class="hakkinda" id="hakkinda">
+            <div class="hakkinda-numara">04 <span class="altin-yildiz">✦</span></div>
+
+            <div class="hakkinda-icerik">
+                <span class="kucuk-baslik">İZGE HAKKINDA</span>
+                <h2>Her fikrin<br>bir anlatım biçimi var.</h2>
+                <p>
+                    İZGE, yaratıcı fikirleri görsel tasarımlara
+                    dönüştürmek için geliştirilen yapay zekâ
+                    destekli bir tasarım platformudur.
+                    Tasarım sürecini daha anlaşılır ve erişilebilir
+                    hâle getirmeyi amaçlar.
+                </p>
+                <a href="tasarim.html" class="hakkinda-buton">
+                    Hemen Tasarlamaya Başla ↗
+                </a>
+            </div>
+
+            <span class="hakkinda-buyuk-yildiz">✧</span>
+        </section>
+
+    </main>
+
+    <footer class="alt-bilgi">
+        <img src="logo.png" alt="İZGE">
+        <p>Fikirlerini tasarıma dönüştür. <span class="altin-yildiz">✦</span></p>
+        <span>© 2026 İZGE · Tüm hakları saklıdır.</span>
+    </footer>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
 </body>
 </html>

@@ -2,85 +2,121 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>İZGE | Tasarım Oluştur</title>
-  <link rel="stylesheet" href="tasarim.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İZGE | Tasarımını Anlat</title>
+    <link rel="stylesheet" href="tasarim.css">
 </head>
 <body>
 
-  <header class="header">
-  <a href="index.html" class="logo">
-  <img src="logo.png" alt="İZGE Logo">
-</a>
-    <a href="index.html" class="back-link">← Ana Sayfaya Dön</a>
-  </header>
+    <header class="header">
+        <a href="index.html" class="logo">
+            <img src="logo.png" alt="İZGE Logo">
+        </a>
+        <a href="index.html" class="back-link">← Ana sayfaya dön</a>
+    </header>
 
-  <main class="container">
+    <main class="container">
 
-    <div class="step-info">
-      <span>01 / 03</span>
-      <span>TASARIM SÜRECİ</span>
-    </div>
+        <div class="step-info">
+            <span>ADIM 01 — 03</span>
+            <span>TASARIM SÜRECİ</span>
+        </div>
 
-    <div class="progress">
-      <div class="progress-fill"></div>
-    </div>
+        <div class="progress">
+            <div class="progress-fill"></div>
+        </div>
 
-    <section class="intro">
-      <p class="eyebrow">İLK ADIM</p>
-      <h1>Hayalindeki tasarımı <span>anlat.</span></h1>
-      <p>Fikrini bizimle paylaş. İZGE, onu görsel bir tasarım fikrine dönüştürmene yardımcı olsun.</p>
-    </section>
+        <section class="design-layout">
 
-    <section class="form-card">
+            <div class="intro">
+                <p class="eyebrow">İLK ADIM / FİKRİNİ TANIMLA</p>
 
-      <div class="field">
-        <label for="category">Tasarım kategorisi</label>
-        <select id="category">
-          <option value="">Kategori seç</option>
-          <option>Afiş ve Poster</option>
-          <option>Sosyal Medya Tasarımı</option>
-          <option>Broşür ve El İlanı</option>
-          <option>Logo ve Marka Grafikleri</option>
-          <option>Kapak ve Editoryal Tasarım</option>
-          <option>Kartvizit ve Davetiye</option>
-          <option>Ambalaj Tasarımı</option>
-        </select>
-      </div>
+                <h1>
+                    Tasarımını<br>
+                    <span>anlat.</span>
+                </h1>
 
-      <div class="field">
-        <label for="designName">Tasarımının adı</label>
-        <input id="designName" type="text" placeholder="Örn. Yeni koleksiyon tanıtımı">
-      </div>
+                <p class="intro-description">
+                    Her tasarım bir düşünceyle başlar.
+                    Nasıl bir çalışma yapmak istediğini anlat,
+                    tasarımının ilk adımını birlikte oluşturalım.
+                </p>
 
-      <div class="field">
-        <label for="description">Nasıl bir tasarım istiyorsun?</label>
-        <textarea id="description" rows="5" placeholder="Tasarımının konusunu, vermek istediğin mesajı ve hayalindeki görünümü anlat..."></textarea>
-      </div>
+                <div class="side-note">
+                    <span class="side-number">01</span>
+                    <p>Fikrini belirle.<br>Gerisini adım adım şekillendir.</p>
+                </div>
 
-      <div class="field">
-        <label for="purpose">Tasarımın amacı</label>
-        <select id="purpose">
-          <option value="">Bir amaç seç</option>
-          <option>Tanıtım ve reklam</option>
-          <option>Marka kimliği oluşturma</option>
-          <option>Bilgilendirme</option>
-          <option>Sosyal medya paylaşımı</option>
-          <option>Kişisel kullanım</option>
-        </select>
-      </div>
+                <div class="side-symbol">✳</div>
+            </div>
 
-      <button id="continueButton" class="continue-button">
-        Devam Et <span>→</span>
-      </button>
+            <section class="form-area">
 
-    </section>
+                <div class="form-heading">
+                    <span>PROJE BİLGİLERİ</span>
+                    <p>Başlamak için aşağıdaki alanları doldur.</p>
+                </div>
 
-    <p class="bottom-note">İZGE · Fikrinden tasarıma.</p>
+                <div class="field">
+                    <label for="category">01. Tasarım kategorisi</label>
+                    <select id="category">
+                        <option value="">Kategori seç</option>
+                        <option>Afiş ve Poster</option>
+                        <option>Sosyal Medya Tasarımı</option>
+                        <option>Broşür ve El İlanı</option>
+                        <option>Logo ve Marka Grafikleri</option>
+                        <option>Kapak ve Editoryal Tasarım</option>
+                        <option>Kartvizit ve Davetiye</option>
+                        <option>Ambalaj Tasarımı</option>
+                    </select>
+                </div>
 
-  </main>
+                <div class="field">
+                    <label for="designName">02. Tasarımının adı</label>
+                    <input
+                        id="designName"
+                        type="text"
+                        placeholder="Örn. Yeni koleksiyon tanıtımı">
+                </div>
 
-  <script src="tasarim.js"></script>
+                <div class="field">
+                    <label for="description">03. Nasıl bir tasarım istiyorsun?</label>
+                    <textarea
+                        id="description"
+                        rows="5"
+                        placeholder="Tasarımının konusunu, vermek istediğin mesajı ve hayalindeki görünümü anlat..."></textarea>
+                </div>
+
+                <div class="field">
+                    <label for="purpose">04. Tasarımın amacı</label>
+                    <select id="purpose">
+                        <option value="">Bir amaç seç</option>
+                        <option>Tanıtım ve reklam</option>
+                        <option>Marka kimliği oluşturma</option>
+                        <option>Bilgilendirme</option>
+                        <option>Sosyal medya paylaşımı</option>
+                        <option>Kişisel kullanım</option>
+                    </select>
+                </div>
+
+                <div class="form-bottom">
+                    <span>SONRAKİ ADIM: TARZINI SEÇ</span>
+                    <button id="continueButton" class="continue-button">
+                        Devam Et <span>→</span>
+                    </button>
+                </div>
+
+            </section>
+
+        </section>
+
+        <footer class="bottom-note">
+            İZGE <span>·</span> Fikrinden tasarıma.
+        </footer>
+
+    </main>
+
+    <script src="tasarim.js"></script>
 </body>
 </html>
